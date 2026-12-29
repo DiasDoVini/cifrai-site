@@ -1,5 +1,7 @@
+**English** | [Português (Brasil)](README.pt-BR.md)
+
 # Cifrai — site
 
-Página pública do Cifrai (GitHub Pages): a política de privacidade usada nas lojas.
+Public page for Cifrai (GitHub Pages): the privacy policy used in the app stores.
 
-- Política: https://diasdovini.github.io/cifrai-site/privacidade/
+- Policy: https://diasdovini.github.io/cifrai-site/privacidade/
